@@ -1,0 +1,121 @@
+<!--HTML (HyperText Markup Language) is the standard language used to create web pages. It structures content on the internet by using tags to define elements like headings, paragraphs, images, links, and more.
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basic.html</title>
+    <style>                                                            /* INTERNAL CSS */
+        p{
+            background-color: chocolate;
+            height: 1rem;
+            width: 100%;
+        }
+        table , th , td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body style="background-color: rgb(191, 218, 246);">    
+
+    <h1 style="color: rgb(249, 74, 249);" id="js">Hello, World! </h1>
+    <button onclick ="displayResult()">change text</button>
+
+
+      <p title="paragraph">This is a simple <br> HTML page.</p>  <!-- this is para with breakline-->
+      <img  src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/800px-HTML5_logo_and_wordmark.svg.png" alt="" width="150px" height="150px" >  <!-- ABSOLTE LINK-->
+      <p><strong>html coding </strong> </p>
+      <p><em>html coding</em></p>
+      <p><i>html coding</i></p>
+      <p><mark>html coding</mark></p>. <!-- for highlighting txt-->
+      <p><del>html coding</del></p>
+      <p><sub>hello</sub><sup>World</sup></p>
+      <pre style="color: darkblue;"> AN UNVISTED link is underlined and blue</pre>
+      <pre style="color:purple;"> AN VISTED link is underlined and purple</pre>
+      <pre style="color: red;"> AN ACTIVE  link is underlined and red</pre>
+
+      <table>. <!-- using internal CSS for desgnimg layout-->
+        <tr>
+            <th>firstname</th>
+            <th>lastname</th>
+            <th>age</th>
+        </tr>
+        <tr>
+            <td>jill</td>
+            <td>smith</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>smith</td>
+            <td>critianian</td>
+            <td>27</td>
+        </tr>
+
+      </table>
+
+      <ol style="list-style-type:square;">. <!-- creating list with styling-->
+        <li>apple</li>
+        <li>banana</li>
+        <li>orange</li>
+      </ol>
+
+      <form action="">
+        <input type="radio" name="gender" value="male" checked> male
+        <input type="radio" name="gender" value="female" checked> female
+        <input type="radio" name="gender" value="child" checked> child
+        <input type="submit" value="submit">
+      </form>
+      </form>
+      </form>
+
+      <iframe src="" frameborder="0"> iframe can be used as the target for a link! </iframe>
+<script> // 'clients side script'
+/// two of using javascript -- (1). scripting statements. (2) .external script file through the src attribute   
+
+    function displayResult() {
+        document.getElementById("js").innerHTML = "hello coder's";
+    }
+
+</script>    
+</body>
+</html>
+
+`data-*` attributes: Using `data-*` attributes for storing custom data. 
+
+
+
+<!--
+
+- **Key Concepts:**
+- **Tags**: Markup elements like `<h1>`, `<p>`, `<img>`, `<a>`.
+- **Attributes**: Additional info inside tags, e.g., `<a href="url">`.        attribute name = href , attribute value = URL 
+- **Elements**: The complete tags and their content.
+
+
+- **Semantic HTML**: Using meaningful tags like `<header>`, `<footer>`, `<article>`, `<section>` to improve accessibility and SEO.
+- **Forms and Inputs**: Creating user input forms with `<form>`, `<input>`, `<select>`, `<textarea>`.
+- **Media Elements**: Embedding images (`<img>`), videos (`<video>`), audio (`<audio>`).
+- **CSS Integration**: Styling HTML elements with CSS for better presentation.
+- **Basic Accessibility**: Using alt text for images, proper heading hierarchy.
+
+
+ Advanced users utilize HTML5 features, integrate with CSS and JavaScript, and optimize for responsiveness and accessibility.
+
+ - **HTML5 Features**:
+  - New semantic tags (`<nav>`, `<aside>`, `<figure>`, `<figcaption>`, `<main>`, `<section>`).
+  - Multimedia capabilities (`<video>`, `<audio>`, `<canvas>`).
+  - Web Storage APIs (localStorage/sessionStorage).
+  - Offline capabilities and offline storage.
+- **Custom Data Attributes**: Using `data-*` attributes for storing custom data.
+- **Responsive Design**: Creating layouts that adapt to different devices using media queries.
+- **Accessibility and SEO**: Implementing ARIA roles, landmarks, and semantic tags.
+- **Integration with JavaScript**: Dynamic content manipulation, event handling, and creating interactive web pages.
+
+
+ Block Elemnts- h1 , p , table , div
+ inline ELements - span , img , button , a 
+  -->
